@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I Don't Guess.I Research.Then I Buy.</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../cssfiles/style.css">
+</head>
+
+<body>
+
+    <!-- 鼠标跟随器 -->
+    <div class="mouse-follower" id="mouseFollower"></div>
+
+    <!-- Hero Section -->
+    <section class="hero-bg min-h-screen flex items-center justify-center relative pt-20">
+        <!-- 背景动画球体 -->
+        <div class="floating-orb orb-1"></div>
+        <div class="floating-orb orb-2"></div>
+
+        <!-- 内容 -->
+        <div class="relative z-10 max-w-6xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+
+            <!-- 左侧文字 -->
+            <div class="text-white">
+                <h1 class="text-5xl lg:text-6xl font-bold mb-6 leading-tight">
+                    I Don't Guess. I Research.
+                    <span class="text-glow text-blue-400">Then I Buy.</span>
+                </h1>
+
+                <p class="text-xl text-gray-300 mb-8 leading-relaxed">
+                    Before every trade, I spend <strong>40+ hours</strong> analyzing earnings reports, market trends, and company fundamentals. 
+                    Most traders gamble. I do the homework — so you don't have to.
+                </p>
+
+                <!-- 特点列表 -->
+                <ul class="space-y-4 mb-10">
+                    <li class="flex items-center text-lg text-gray-200">
+                        <span class="w-2 h-2 bg-blue-400 rounded-full mr-3"></span>
+                        Deep market research & due diligence
+                    </li>
+                    <li class="flex items-center text-lg text-gray-200">
+                        <span class="w-2 h-2 bg-blue-400 rounded-full mr-3"></span>
+                        Personalized investment strategies
+                    </li>
+                    <li class="flex items-center text-lg text-gray-200">
+                        <span class="w-2 h-2 bg-blue-400 rounded-full mr-3"></span>
+                        Real-world trading experience
+                    </li>
+                </ul>
+
+                <!-- CTA 按钮 -->
+                <button
+                    class="btn-primary bg-blue-500 hover:bg-blue-600 text-white font-bold py-4 px-8 rounded-lg text-lg transition-all duration-300 shadow-lg hover:shadow-xl">
+                    Start Learning Today →
+                </button>
+            </div>
+
+            <!-- 右侧卡片 -->
+            <div class="relative">
+                <!-- 主卡片 -->
+                <div
+                    class="card-hover bg-gradient-to-br from-blue-900 to-blue-800 rounded-2xl p-8 shadow-2xl border border-blue-700">
+                    <div class="flex items-center mb-6">
+                        <div
+                            class="w-20 h-20 bg-gradient-to-br from-blue-400 to-blue-600 rounded-full flex items-center justify-center text-3xl font-bold text-white shadow-lg">
+                            BB
+                        </div>
+                        <div class="ml-4">
+                            <h3 class="text-2xl font-bold text-white">Bella Ben</h3>
+                            <p class="text-blue-300">Professional Stock Broker</p>
+                        </div>
+                    </div>
+
+                    <!-- 统计数据 -->
+                    <div class="grid grid-cols-3 gap-4 mb-6 py-6 border-y border-blue-700">
+                        <div class="text-center">
+                            <div class="stat-number">500+</div>
+                            <p class="text-blue-200 text-sm">Successful Clients</p>
+                        </div>
+                        <div class="text-center">
+                            <div class="stat-number">15+</div>
+                            <p class="text-blue-200 text-sm">Years Experience</p>
+                        </div>
+                        <div class="text-center">
+                            <div class="stat-number">98%</div>
+                            <p class="text-blue-200 text-sm">Success Rate</p>
+                        </div>
+                    </div>
+
+                    <!-- 描述 -->
+                    <p class="text-gray-200 leading-relaxed mb-6">
+                        With extensive research and real-world trading experience, I help investors navigate the U.S.
+                        stock market with confidence. Every decision is backed by thorough analysis.
+                    </p>
+
+                    <!-- 技能标签 -->
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-blue-700 text-blue-200 px-3 py-1 rounded-full text-sm">Fundamental
+                            Analysis</span>
+                        <span class="bg-blue-700 text-blue-200 px-3 py-1 rounded-full text-sm">Risk Management</span>
+                        <span class="bg-blue-700 text-blue-200 px-3 py-1 rounded-full text-sm">Portfolio Building</span>
+                    </div>
+                </div>
+
+                <!-- 浮动装饰 -->
+                <div class="absolute -bottom-4 -right-4 w-32 h-32 bg-blue-500 rounded-full opacity-10 blur-3xl"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About & CTA Section -->
+    <section class="bg-gradient-to-b from-slate-900 via-slate-800 to-slate-900 py-20 px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold text-white mb-12 text-center">
+                Why Choose Bella Ben?
+            </h2>
+
+            <!-- 特性网格 -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+                <!-- 卡片1 -->
+                <div
+                    class="card-hover bg-slate-700 bg-opacity-50 backdrop-blur rounded-xl p-8 border border-slate-600 hover:border-blue-500">
+                    <div class="text-4xl mb-4">📊</div>
+                    <h3 class="text-xl font-bold text-white mb-3">Deep Research</h3>
+                    <p class="text-gray-300">Comprehensive market analysis before every investment decision</p>
+                </div>
+
+                <!-- 卡片2 -->
+                <div
+                    class="card-hover bg-slate-700 bg-opacity-50 backdrop-blur rounded-xl p-8 border border-slate-600 hover:border-blue-500">
+                    <div class="text-4xl mb-4">🎯</div>
+                    <h3 class="text-xl font-bold text-white mb-3">Proven Track Record</h3>
+                    <p class="text-gray-300">500+ successful clients with consistent positive returns</p>
+                </div>
+
+                <!-- 卡片3 -->
+                <div
+                    class="card-hover bg-slate-700 bg-opacity-50 backdrop-blur rounded-xl p-8 border border-slate-600 hover:border-blue-500">
+                    <div class="text-4xl mb-4">🚀</div>
+                    <h3 class="text-xl font-bold text-white mb-3">Real-World Expertise</h3>
+                    <p class="text-gray-300">15+ years of hands-on trading and investment experience</p>
+                </div>
+            </div>
+
+            <!-- 最终CTA -->
+            <div class="text-center">
+                <p class="text-xl text-gray-300 mb-8">
+                    Ready to transform your investment journey?
+                </p>
+                <button
+                    class="btn-primary bg-blue-500 hover:bg-blue-600 text-white font-bold py-4 px-10 rounded-lg text-lg transition-all duration-300 shadow-lg hover:shadow-xl">
+                    Get Started Now - Limited Spots Available
+                </button>
+            </div>
+        </div>
+    </section>
+
+
+
+</body>
+
+</html>
